@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — anil@aras</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme") ||
+        (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <style>
+    body { padding: 0; }
+    .nf { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; gap: 6px; font: 15px/1.7 var(--mono); }
+    .nf .err { color: var(--red); }
+    .nf big { font: 600 clamp(3rem, 12vw, 6rem)/1 var(--mono); color: var(--line2); margin-bottom: 24px; }
+  </style>
+</head>
+<body>
+  <main class="wrap nf">
+    <big>404</big>
+    <p><span class="ps1">anil@aras</span>:<span class="path">~</span>$ cd <span id="p">/bu/sayfa</span></p>
+    <p class="err">bash: cd: <span id="p2">/bu/sayfa</span>: Böyle bir dosya ya da dizin yok</p>
+    <p><span class="ps1">anil@aras</span>:<span class="path">~</span>$ <a href="/">cd ~</a><span class="cursor" aria-hidden="true"></span></p>
+  </main>
+  <script>
+    var p = decodeURIComponent(location.pathname).slice(0, 80);
+    document.getElementById("p").textContent = p;
+    document.getElementById("p2").textContent = p;
+  </script>
+</body>
+</html>

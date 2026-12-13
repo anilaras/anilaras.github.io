@@ -1,206 +1,281 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>anil@aras: ~</title>
+  <meta name="description" content="Anıl Aras — yazılım geliştirici, gömülü sistemler ve Linux. IoT, masaüstü araçları, web ve birkaç oyun.">
+  <meta name="theme-color" content="#1d2021">
+  <link rel="canonical" href="https://anilaras.com.tr/">
+  <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
 
-<html>
-	<head>
-		<title>Anıl ARAS</title>
-		<meta charset="utf-8" />
-		<meta name="theme-color" content="#2196f3">
-		<link rel="shortcut icon" href="/images/favicon.ico" type="image/x-icon">
-                <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
-			<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<!--[if lte IE 8]><script src="assets/js/html5shiv.js"></script><![endif]-->
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<!--[if lte IE 9]><link rel="stylesheet" href="assets/css/ie9.css" /><![endif]-->
-		<!--[if lte IE 8]><link rel="stylesheet" href="assets/css/ie8.css" /><![endif]-->
-		  <!-- Compiled and minified CSS -->
-          <!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-109073582-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Anıl Aras — yazılım & donanım mühendisi">
+  <meta property="og:description" content="Gömülü sistemler, IoT, Linux araçları, web ve birkaç oyun.">
+  <meta property="og:url" content="https://anilaras.com.tr/">
+  <meta property="og:image" content="https://anilaras.com.tr/images/avatar.jpg">
+  <meta name="twitter:card" content="summary">
 
-  gtag('config', 'UA-109073582-1');
-</script>
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-109073582-2"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Anıl Aras","jobTitle":"Software & Hardware Engineer","url":"https://anilaras.com.tr/","image":"https://anilaras.com.tr/images/avatar.jpg","sameAs":["https://github.com/anilaras"]}
+  </script>
 
-  gtag('config', 'UA-109073582-2');
-</script>
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme") ||
+        (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
 
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-		<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
-	</head>
-	<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-<script>
-  (adsbygoogle = window.adsbygoogle || []).push({
-    google_ad_client: "ca-pub-5383694493579845",
-    enable_page_level_ads: true
-  });
-</script>
-	<body class="is-loading">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#projects">içeriğe geç</a>
 
-		<!-- Wrapper -->
-			<div id="wrapper">
-			<p><a href="https://nullgeek.blogspot.com.tr" class="buton" id="butblog">blog</a></p>
-			<p><a href="/CV.pdf" class="buton" id="butblog">Özgeçmiş</a></p>
+  <main class="wrap">
 
-				<!-- Main -->
-					<section id="main">
-						<header>
-							<span class="avatar"><img id="av" src="images/avatar.jpg" alt="" /></span>
-							<h1 id="isim">Anıl ARAS</h1>
-							<p id="meslek">Software & Hardware Engineer</p>
-						</header>
-						
-						
-						
+    <!-- ===================== giriş ===================== -->
+    <section id="home" class="win row hero" data-win="0">
+      <div class="row__label">
+        <figure class="panel avatar" id="avatar">
+          <figcaption class="panel__title">avatar.jpg</figcaption>
+          <pre class="avatar__ascii" id="ascii" aria-hidden="true"></pre>
+          <img class="avatar__img" id="avatarImg" src="images/avatar.jpg" alt="Anıl Aras" width="640" height="640">
+          <button class="avatar__toggle" id="avatarToggle" type="button">[ascii]</button>
+        </figure>
+      </div>
 
-						<footer>
-							<ul class="icons">
-								<li><a href="https://github.com/anilaras/" class="fa fa-git">Github</a></li>
-								<li><a href="https://sites.google.com/view/anilaras/ana-sayfa" class="fa fa-rss" alt="Blog">Blog</a></li>
-								<li><a href="mailto:anilaras1@gmail.com" class="fa fa-envelope-o">Mail</a></li>
-								<!--<li><a href="https://www.facebook.com/anilaras97" class="fa-facebook">Facebook</a></li>-->
-							</ul>
-						</footer>
-						<!--<hr />
-						 <button onclick="myFunction()" >İLETİŞİM FORMUNU AÇ</button>
-						
-						<div id="iletisim" style="display:none">
-								<br>
-						<form id="iletisim" method="POST">
-								<div class="field">
-								<input type="text" name="isim" placeholder="İSMİNİZ">
-								</div>
-								<div class="field">
-								<input type="email" name="_replyto" placeholder="E-POSTA ADRESİNİZ">
-								</div>
-								<div class="field">
-								<input type="hidden" name="_subject" value="İletişim Formu Dolduruldu" />
-								</div>
-								<div class="field">
-								<textarea name="mesaj" placeholder="MESAJINIZ"></textarea>
-								</div>
-								<div class="field">
-								<input type="text" name="_gotcha" style="display:none" />
-								</div>
-								<input type="submit" value="Gönder">
-								</form>
-								<script>
-								var iletisim = document.getElementById('iletisim');
-								iletisim.setAttribute('action', '//formspree.io/' + 'anilaras1' + '@' + 'gmail' + '.' + 'com');
-								</script>
-						</div> -->
-					</section> 
-					<script>
-							function myFunction() {
-								var x = document.getElementById("iletisim");
-								if (x.style.display === "none") {
-									x.style.display = "block";
-								} else {
-									x.style.display = "none";
-								}
-							}
-							</script>
-							
-							
-				<!-- Footer -->
-					<footer id="footer">
-						<ul class="copyright">
-							<li></li>
-							<li> <a href=""></a></li>
-						</ul>
-					</footer>
+      <div class="row__body">
+        <p class="motd" id="motd">Last login: — on tty1</p>
+        <p class="cmd"><span class="ps1">anil@aras</span>:<span class="path">~</span>$ whoami</p>
+        <h1>Anıl Aras</h1>
+        <p class="role">yazılım geliştirici · gömülü sistemler &amp; donanım · linux</p>
 
-			</div>
+        <p class="lead">
+          Bursa'dayım. Görsentam'da yazılım geliştiriyorum. Şirket içi uygulamalar, yapay zeka
+          araçlarının entegrasyonu ve bunların koştuğu Linux sunucular, GPU'lu sanallaştırma
+          altyapısı bende. Ondan önce bir startup'ta devre kartı tasarlayıp üstüne firmware,
+          Android uygulaması ve sunucu tarafını yazdım. Mikrodenetleyiciden Buildroot ile
+          derlenmiş gömülü Linux'a kadar donanımın her katmanında çalıştım. Boş zamanlarımda
+          seri port terminalleri yazıyor, eski donanımları kurcalıyorum.
+        </p>
 
-		<!-- Scripts -->
-			<!--[if lte IE 8]><script src="assets/js/respond.min.js"></script><![endif]-->
-			<script>
-				if ('addEventListener' in window) {
-					window.addEventListener('load', function() { document.body.className = document.body.className.replace(/\bis-loading\b/, ''); });
-					document.body.className += (navigator.userAgent.match(/(MSIE|rv:11\.0)/) ? ' is-ie' : '');
-				}
-			
-var currentTime = new Date().getHours();
-if (7 <= currentTime && currentTime < 20) {
-    if (document.body) {
-        document.body.background = "./images/bg.jpg";
-    }
-}
-else {
-    if (document.body) {
-        document.body.background = "./images/bg-night.jpg";
-    }
-}
+        <p class="cmd"><span class="ps1">anil@aras</span>:<span class="path">~</span>$ uptime</p>
+        <p class="out" id="uptime">up 9 yıl, 1 user, load average: 0.42</p>
 
-document.onkeydown = checkKey;
-    var kanomicode = 0;
+        <nav class="tui-buttons" aria-label="Hızlı bağlantılar">
+          <a href="#projects">[ projeler ]</a>
+          <a href="/CV.pdf" target="_blank" rel="noopener">[ cv.pdf ]</a>
+          <a href="https://github.com/anilaras" target="_blank" rel="noopener">[ github ]</a>
+          <a href="mailto:anilaras1@gmail.com">[ mail ]</a>
+        </nav>
 
-	function clear(){
-		document.body.background="./images/bg.jpg";
-		document.getElementById("main").style.visibility = "visible";
-	}
-function checkKey(e) {
+        <!-- canlı komut satırı: terminale açılan kapı -->
+        <form class="cmd liveprompt" id="heroPrompt" autocomplete="off">
+          <label for="heroIn"><span class="ps1">anil@aras</span>:<span class="path">~</span>$</label>
+          <span class="liveprompt__field">
+            <input id="heroIn" spellcheck="false" autocapitalize="off" enterkeyhint="go" aria-label="Komut yazın">
+            <span class="liveprompt__ghost" id="heroGhost" aria-hidden="true"><span class="cursor"></span> <span class="liveprompt__hint">bir komut yazın, ör. help</span></span>
+          </span>
+        </form>
+      </div>
+    </section>
 
-    e = e || window.event;
+    <!-- ===================== projeler ===================== -->
+    <section id="projects" class="win row" data-win="1">
+      <header class="row__label">
+        <p class="kicker">$ ls ~/projects</p>
+        <h2>Projeler</h2>
+        <p class="note">Son zamanlarda en çok vakit harcadıklarım: endüstriyel araçlar ve Linux yardımcıları.</p>
+      </header>
 
-    if (e.keyCode == '38') {
-        document.getElementById("meslek").innerHTML = "up arrow!";
-        kanomicode += 2;
-    }
-    else if (e.keyCode == '40') {
-        document.getElementById("meslek").innerHTML = "down arrow!";
-        kanomicode += 3;
-    }
-    else if (e.keyCode == '37') {
-        document.getElementById("meslek").innerHTML = "left arrow!";
-        kanomicode += 4;
-    }
-    else if (e.keyCode == '39') {
-        document.getElementById("meslek").innerHTML = "right arrow!";
-        kanomicode += 5;
-    }
-    else if (e.keyCode == '65') {
-        document.getElementById("meslek").innerHTML = "A";
-        kanomicode += 6;
-    }
-    else if (e.keyCode == '66') {
-        document.getElementById("meslek").innerHTML = "B";
-        kanomicode += 7;
-    }
-    else if (e.keyCode == '13') {
-        document.getElementById("meslek").innerHTML = "Start";
-        kanomicode += 8;
-    }
-    console.log(kanomicode);
+      <div class="row__body">
+        <div class="showcase" id="showcase"></div>
 
-    if (kanomicode == 49){
-		
-		document.body.background="./images/pse.png";
-		document.getElementById("main").style.visibility = "hidden";
-		kanomicode = 0;
-		document.getElementById("meslek").innerHTML = "Computer Engineer";
-		setTimeout(function(){document.body.background="./images/bg.jpg";
-		document.getElementById("main").style.visibility = "visible";
-	} , 3000);
-    }
-	else if (kanomicode > 50) {
-		kanomicode = 0;
-		document.getElementById("meslek").innerHTML = "Computer Engineer";
+        <div class="archive" id="archive">
+          <h3 class="sub">Diğer projeler</h3>
+          <p class="note">Yıllar içinde biriken küçük-büyük işler. Kapalı kaynak olanlar şirket ve müşteri projeleri.</p>
+          <div class="filterbar">
+            <div class="chips" id="chips" role="group" aria-label="Kategori"></div>
+            <label class="search">
+              <span aria-hidden="true">/</span>
+              <input id="search" type="search" spellcheck="false" placeholder="ara: modbus, oyun, C#…" aria-label="Projelerde ara">
+            </label>
+          </div>
+          <ul class="plist" id="plist"></ul>
+          <p class="out muted" id="empty" hidden>grep: eşleşme yok.</p>
+          <noscript><p>Liste için JavaScript gerekiyor: <a href="https://github.com/anilaras?tab=repositories">github.com/anilaras</a></p></noscript>
+          <p class="more">
+            <button class="btn" id="moreBtn" type="button" hidden></button>
+            <a href="https://github.com/anilaras?tab=repositories" target="_blank" rel="noopener">GitHub'daki tüm depolar →</a>
+          </p>
+        </div>
+      </div>
+    </section>
 
-	}
+    <!-- ===================== hakkımda ===================== -->
+    <section id="about" class="win row" data-win="2">
+      <header class="row__label">
+        <p class="kicker">$ man anil</p>
+        <h2>Hakkımda</h2>
+      </header>
 
-	
-}
+      <div class="row__body man">
+        <h3>KISACA</h3>
+        <div class="prose">
+          <p>
+            Ar-Ge ve startup ortamlarında, bir işin fikir aşamasından sahadaki cihaza kadar her
+            adımında çalıştım: devre şeması, PCB, firmware, cihazla konuşan sunucu, onu yöneten
+            panel ve telefondaki uygulama. Bu yüzden genelde "bu kimin işi?" sorusunun cevabı
+            ben oluyorum.
+          </p>
+          <p>
+            Bugünlerde hem yazılım geliştiriyor hem de altyapıyla uğraşıyorum. Bir yanda şirket içi
+            uygulamalar ve yapay zeka araçlarının entegrasyonu, öbür yanda Red Hat ve Ubuntu
+            sunucular, Proxmox üzerinde GPU'lu sanal makineler ve MLOps altyapısı.
+          </p>
+          <p>
+            Gömülü tarafta mikrodenetleyiciden gömülü Linux'a kadar çalıştım. Buildroot ile cihaza
+            özel Linux imajları hazırladım. Elim hala havyada.
+          </p>
+        </div>
 
-</script>
+        <h3>NELERLE ÇALIŞIRIM</h3>
+        <dl class="opts">
+          <dt>Yazılım</dt><dd>C# .NET (MVC, Web API, masaüstü), C/C++, Java/Android, Python, JavaScript, PHP, PostgreSQL. Masaüstü araçlar, web panelleri, REST API'ler, mobil uygulamalar.</dd>
+          <dt>Gömülü &amp; elektronik</dt><dd>Arduino/ESP, Raspberry Pi, Banana Pi, gömülü Linux (Buildroot). Devre tasarımı ve üretim süreci. Modbus, RS-485, MQTT, IR.</dd>
+          <dt>Linux &amp; altyapı</dt><dd>Red Hat, Ubuntu, Proxmox, Docker, ağ yönetimi, yedekleme. GPU sunucular (NVIDIA A4500), MLOps.</dd>
+          <dt>Oyun &amp; grafik</dt><dd>LibGDX, MonoGame, three.js, Canvas. Fizik simülasyonları ve pixel art.</dd>
+        </dl>
 
-	</body>
+        <h3>BİLİNEN HATALAR</h3>
+        <p>Bir proje bitmeden yenisine başlar. Gece 3'te "son bir commit" der.
+          Amatör telsizcilik, astrofotoğrafçılık ve 3D yazıcılar yüzünden boş zaman diye bir şeyi yoktur.</p>
+      </div>
+    </section>
+
+    <!-- ===================== deneyim ===================== -->
+    <section id="log" class="win row" data-win="3">
+      <header class="row__label">
+        <p class="kicker">$ last anil</p>
+        <h2>Deneyim</h2>
+      </header>
+
+      <div class="row__body">
+        <ol class="jobs">
+          <li>
+            <p class="jobs__date"><span>2024 — bugün</span><span class="live">● still logged in</span></p>
+            <h3>Görsentam Tarım Teknolojileri A.Ş.</h3>
+            <p class="jobs__role">Software Developer · Sistem Mühendisi · Bursa</p>
+            <p>Şirket içi yazılım geliştirme, yapay zeka araçlarının entegrasyonu. Proxmox üzerinde GPU'lu sanallaştırma altyapısını ve MLOps altyapısını kurdum. Red Hat sunucuların bakımı da bende.</p>
+          </li>
+          <li>
+            <p class="jobs__date"><span>2020 — 2023</span></p>
+            <h3>Wiome Yazılım Elektronik</h3>
+            <p class="jobs__role">Ar-Ge Müdürü · Donanım/Yazılım Mühendisi · Bursa</p>
+            <p>Akıllı otopark ve giriş kapısı sistemleri: devre tasarımı, üretim, firmware, Android uygulaması, sunucu. Cihazlara uzaktan güncelleme dağıtan bir build sistemi.</p>
+          </li>
+          <li>
+            <p class="jobs__date"><span>2017 — 2019</span></p>
+            <h3>µMarine Üniversite Ar-Ge Grubu</h3>
+            <p class="jobs__role">Yazılım ve Donanım Tasarımcısı · Sivas</p>
+            <p>İnsansız sualtı araçlarının (ROV) yazılımı ve donanımı.</p>
+          </li>
+          <li>
+            <p class="jobs__date"><span>2018</span></p>
+            <h3>Matriks Bilgi Dağıtım Hizmetleri</h3>
+            <p class="jobs__role">Stajyer · İstanbul</p>
+            <p>.NET tabanlı bir CRM projesi.</p>
+          </li>
+        </ol>
+
+        <div class="side">
+          <div class="panel side__box">
+            <span class="panel__title">eğitim</span>
+            <p><b>Cumhuriyet Üniversitesi</b><br>Bilgisayar Mühendisliği · Sivas</p>
+          </div>
+          <div class="panel side__box">
+            <span class="panel__title">belgeler</span>
+            <ul class="certs">
+              <li>Teknofest 2018 — Başarı Belgesi</li>
+              <li>Teknofest 2019 — Katılım Belgesi</li>
+              <li>SSB Robotik — Katılım Belgesi</li>
+              <li>Linux Yaz Kampı 2016 — Sistem Yöneticiliği (117 saat)</li>
+              <li>İngilizce B1</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== iletişim ===================== -->
+    <section id="contact" class="win row" data-win="4">
+      <header class="row__label">
+        <p class="kicker">$ finger anil</p>
+        <h2>İletişim</h2>
+      </header>
+
+      <div class="row__body">
+        <p class="contact__lead">Bir proje, iş birliği ya da sadece donanım muhabbeti için mail atın.
+          Seri port, Modbus veya bir Linux sunucusu sizi uğraştırıyorsa da yazabilirsiniz,
+          en azından birlikte söveriz.</p>
+        <dl class="finger">
+          <dt>E-posta</dt><dd><a href="mailto:anilaras1@gmail.com">anilaras1@gmail.com</a></dd>
+          <dt>GitHub</dt><dd><a href="https://github.com/anilaras" target="_blank" rel="noopener">github.com/anilaras</a></dd>
+          <dt>Özgeçmiş</dt><dd><a href="/CV.pdf" target="_blank" rel="noopener">cv.pdf</a></dd>
+          <dt>Konum</dt><dd>Bursa, Türkiye</dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="manhead manhead--foot wrap">
+    <span>anilaras.com.tr</span>
+    <span class="manhead__mid"><a href="/privacy.html">gizlilik</a> · <button class="linklike" id="termHint" type="button">` ile terminal</button></span>
+    <span id="manDate">Aralık 2026</span>
+  </footer>
+
+  <!-- ===================== tmux durum çubuğu ===================== -->
+  <nav class="tmux" aria-label="Bölümler">
+    <span class="tmux__session">[anil]</span>
+    <ol class="tmux__wins" id="tmuxWins">
+      <li class="w0"><a href="#home" data-win="0">0:~</a></li>
+      <li><a href="#projects" data-win="1">1:projeler</a></li>
+      <li><a href="#about" data-win="2">2:hakkımda</a></li>
+      <li><a href="#log" data-win="3">3:deneyim</a></li>
+      <li><a href="#contact" data-win="4">4:iletişim</a></li>
+    </ol>
+    <span class="tmux__right">
+      <button type="button" id="termBtn" title="Terminal ( ` )">&gt;_<span class="lbl"> terminal</span></button>
+      <button type="button" id="themeBtn" title="Tema değiştir"><span class="lbl">:set bg=</span><span id="themeName">dark</span></button>
+      <span class="tmux__clock" id="clock">"aras" 00:00 14-Ara-26</span>
+    </span>
+  </nav>
+
+  <!-- ===================== terminal ===================== -->
+  <div class="term" id="term" hidden role="dialog" aria-modal="true" aria-label="Terminal">
+    <div class="term__win">
+      <div class="term__bar">
+        <span>anil@aras: ~ — bash</span>
+        <button type="button" id="termClose" aria-label="Kapat">[x]</button>
+      </div>
+      <div class="term__body" id="termBody">
+        <div id="termOut"></div>
+        <form class="term__line" id="termForm" autocomplete="off">
+          <span class="term__ps1"><span class="ps1">anil@aras</span>:<span class="path">~</span>$</span>
+          <input id="termIn" spellcheck="false" autocapitalize="off" aria-label="Komut">
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/projects.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
 </html>
-
